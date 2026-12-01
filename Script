@@ -9,7 +9,7 @@
 # ============================================================================
 
 # Leitura do arquivo CSV.
-dados <- read.csv("arquivo.csv")
+dados <- read.csv("Projeto_Estatistica.csv")
 
 # Definição do nível de significância dos testes estatísticos.
 alpha <- 0.05
